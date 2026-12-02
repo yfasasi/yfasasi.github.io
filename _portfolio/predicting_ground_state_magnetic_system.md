@@ -32,11 +32,11 @@ from ase.calculators.espresso import EspressoProfile,Espresso
 
 Lets consider Iron for example. Its one of most common mono elemental magnetic materials. Iron has aan atomic number of 26 [Ar]3d64S2 giving it 4 unpaired electrons. Unpaired electrons is a neccessary requirement for a system to exhibit magnetism but it is not enough on its own as many materials have unpaired electrons but are on their own not permanent magnet. For the purpose of this tutorial, we are dealing with unpaired electrons. 
 
-### For this notebook, we can use the crystal function to build the bulk iron. We will need to look up the spacegroup number for iron, the basis (where the atomic coordinates will be derived), and the lattice constant. These information will be use to construct the bulk iron.
+For this notebook, we can use the crystal function to build the bulk iron. We will need to look up the spacegroup number for iron, the basis (where the atomic coordinates will be derived), and the lattice constant. These information will be use to construct the bulk iron.
 
-### We will be using the body centered cubic (bcc) phase of iron which has two atoms in its conventional unit cell and one atom in its primitive unit cell. Since we are modelling a typical ferromagnetic phase different than an antiferromagnetism, a one atom primitive cell suffices and will save calculation time.
+We will be using the body centered cubic (bcc) phase of iron which has two atoms in its conventional unit cell and one atom in its primitive unit cell. Since we are modelling a typical ferromagnetic phase different than an antiferromagnetism, a one atom primitive cell suffices and will save calculation time.
 
->Notice that for the conventional unit cell of Fe, the lattice parameter we fed in is 2.8387. But when we request for the one atom primitive unti cell,the lattice parameters reduces to 2.4583. This is because to request for this one atom, the volume needs to be cut by about half. So instead of tracing from edge to edge in the bcc box, the primitive cell simply traces from edge to the center to match the reduced volume. That means sqrt((lattice/2)squared + (lattice/2)squared + (lattie/2)squared) = sqrt(3) / 2 x lattice.
+>Notice that for the conventional unit cell of Fe, the lattice parameter we fed in is 2.8387. But when we request for the one atom primitive unti cell,the lattice parameters reduces to 2.4583. This is because to request for this one atom, the volume needs to be cut by about half. So instead of tracing from edge to edge in the bcc box, the primitive cell simply traces from edge to the center to match the reduced volume. That means sqrt((lattice/2)squared + (lattice/2)squared + (lattie/2)squared) = sqrt(3) / 2  x  lattice.
 
 
 ```python
