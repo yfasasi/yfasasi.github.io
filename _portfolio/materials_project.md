@@ -2,6 +2,7 @@
 title: "From Materials Project to DFT: Fetching, Analyzing, and Visualizing Crystal Structures with Pymatgen & ASE"
 excerpt: "A hands-on guide to querying crystal structures via the Materials Project API, analyzing magnetic moments with ASE and Pymatgen, visualizing in VESTA, and plotting band structures and DOS.<br/><img src='/images/materials_project_files/materials_project_16_1.png'>"
 collection: portfolio
+date: 2026-11-27
 ---
 
 
