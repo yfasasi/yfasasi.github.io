@@ -1,7 +1,6 @@
 ---
 title: "How to use the spglib package to carry out full symmetry analysis of a periodic crystal"
-excerpt: "Step-by-step guide to installing spglib and carrying out full symmetry analysis of periodic crystals, from finding space groups to converting between standard and primitive cells."
-collection: portfolio
+excerpt: "Step-by-step guide to installing spglib and carrying out full symmetry analysis of periodic crystals"
 date: 2026-12-17
 tags:
   - ASE
@@ -22,7 +21,7 @@ At least three descriptors must be present to properly define a crystal. Usually
 
 The good news is spglib work pretty well with the atomic simulation enviroment (`ASE`). We can define these descriptors using standdard ASE `get_` methods.  
 
-This notebook properly examines how to do full symmetry analysis of a periodic system ranging from spacegroup to converting between standadrd conventional cell to small primitive unit cell.
+This notebook properly examines how to do full symmetry analysis of a periodic system.
 
 
 ```python
