@@ -1,7 +1,11 @@
 ---
 title: "How to use the spglib package to carry out full symmetry analysis of a periodic crystal"
+excerpt: "Step-by-step guide to installing spglib and carrying out full symmetry analysis of periodic crystals, from finding space groups to converting between standard and primitive cells."
 collection: portfolio
 date: 2026-12-17
+tags:
+  - ASE
+  - Spglib
 ---
 This notebook uses the [`spglib`](https://spglib.readthedocs.io/en/stable/)  python package to carry out full symmetry analysis of a periodic system. The spglib is a python package maintained by Atsushi Togo. The package can be installed with `pip install spglib`
 
