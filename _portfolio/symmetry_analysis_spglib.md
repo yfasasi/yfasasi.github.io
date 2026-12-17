@@ -183,9 +183,9 @@ print(f"The space group has changed from {symmetry_packets.international} in the
 
 Here is what this result mean:
 
-• Loss of Face-Centering and Inversion (from Fd-3m to P-43m): Replacing 3 of the 4 face-centered atoms with Pt breaks the FCC translational symmetry (go from F--> P) and removes the inversion center. This drops the space group from 227 (Hall F 4d 2 3 -1d, No. 525) to 215 (Hall P -4 2 3, No. 511).
+• Loss of Inversion (from Fd-3m to P-43m): Replacing 3 of the 4 face-centered atoms with Pt breaks the translational symmetry (go from F--> P) and removes the inversion center. This drops the space group from 227 to 215.
 
-• Wyckoff Splitting (from 8b to --> 3d + 1b + 4e): Because the 8 sites are no longer all equivalent, the single 8-fold orbit now splits into three diffrent wyckoff sets that match the new Pt3Ge5 formula:
+• Wyckoff changes (from 8b to --> 3d + 1b + 4e): Because the 8 sites are no longer the same as before, the single 8-fold wyckofs now splits into three different wyckoff sets that match the new Pt3Ge5 formula:
 	
 
 **can displacing the atomic position of some of the Ge atoms in the bulk_Ge achieve the same result?**
