@@ -4,9 +4,6 @@ excerpt: "Step-by-Step guide to converting conventional cell to primitive unit c
 collection: portfolio
 date: 2026-12-18
 tags:
- - ASE
- - pymatgen
- - Spglib
 ---
 
 
