@@ -1,9 +1,14 @@
 ---
 title: "How to convert periodic crystals from Standard conventional unit cell to Primitive unit cell for faster DFT calculations"
-excerpt: "Step-by-Step guide to converting conventional cell to primitive unit cell for DFT calculation
+excerpt: "Step-by-Step guide to converting conventional cell to primitive unit cell for DFT calculation"
 collection: portfolio
 date: 2026-12-18
 tags:
+ - ASE
+ - Pymatgen
+ - Spglib
+ - primitive
+ - conventional
 ---
 
 
