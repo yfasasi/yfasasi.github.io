@@ -12,7 +12,7 @@ tags:
 ---
 
 
-# This notebook shows how to convert a periodic crystal from the standard conventional unit cell into the primitive unit cell for DFT calculation
+This notebook shows how to convert a periodic crystal from the standard conventional unit cell into the primitive unit cell for DFT calculation
 
 There are various reasons one might not want to use the conventional unit cell in periodic DFT calculation. One is that is the conventional unit cell is often too large because it contains more atoms. The primitive unit cell of the same crystal has less atoms. While the primitive unit cell contains exactly one lattice point and can sometimes hide some symmetry, it is still able to define the crystal in a way that makes meaningful sense.
 
