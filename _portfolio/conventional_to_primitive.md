@@ -18,7 +18,7 @@ There are various reasons one might not want to use the conventional unit cell i
 
 > Sometimes, the primitive and conventional unit cells are the same. This is when you have a primitive lattice centering. Hexagonal spacegroup is an example of this situation.
 
-1. One way is passing the flag `primitive_cell = True` to the crystal function in ASE when you define the bulk crystal. For instance, the conventional unit cell of Germanium has 16 atoms, whereas the primitive unit cell has 2. Also note that when you reduce the box from the conventional cell to the base primitive, the cell lenght can change, and often do. This is normal as the code needs to calculate a new cell that fit the current reduction.
+1. One way is passing the flag `primitive_cell = True` to the crystal function in ASE when you define the bulk crystal. For instance, the conventional unit cell of Germanium has 8 atoms, whereas the primitive unit cell has 2. Also note that when you reduce the box from the conventional cell to the base primitive, the cell lenght can change, and often do. This is normal as the code needs to calculate a new cell that fit the current reduction.
 
 
 ```python
