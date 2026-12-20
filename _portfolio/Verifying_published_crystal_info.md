@@ -1,7 +1,7 @@
 ---
 title: "Verifying Published Crystal Structures in Python: A Hands-On ASE Tutorial with Kanatzidisite"
 excerpt: "Verifying published literatures using the Atomic Simulation Enviroment (ASE) package"
-date: 2026-12-20
+date: 2026-12-20 00:00:00 -0500
 ---
 Paper used : ***Bindi, L.; Zhou, X.; Deng, T.; Li, Z.; Wolverton, C. Kanatzidisite: A Natural Compound with Distinctive van der Waals Heterolayered Architecture. J. Am. Chem. Soc. 2023, 145 (33), 18227–18232. DOI: 10.1021/jacs.3c06433***
 
