@@ -1,5 +1,5 @@
 ---
-title: "Verifying Published Crystal Structures in Python: A Hands-On ASE & Pymatgen Tutorial with Kanatzidisite"
+title: "Verifying Published Crystal Structures in Python: A Hands-On ASE Tutorial with Kanatzidisite"
 excerpt: "Verifying crystal information from published literature"
 date: 2026-12-20
 ---
