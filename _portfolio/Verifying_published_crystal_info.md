@@ -1,5 +1,8 @@
-# Verifying Published Crystal Structures in Python: A Hands-On ASE & Pymatgen Tutorial with Kanatzidisite
-
+---
+title: "Verifying Published Crystal Structures in Python: A Hands-On ASE Tutorial with Kanatzidisite"
+excerpt: "Verifying published literatures using the Atomic Simulation Enviroment (ASE) package"
+date: 2026-12-20
+---
 Paper used : ***Bindi, L.; Zhou, X.; Deng, T.; Li, Z.; Wolverton, C. Kanatzidisite: A Natural Compound with Distinctive van der Waals Heterolayered Architecture. J. Am. Chem. Soc. 2023, 145 (33), 18227–18232. DOI: 10.1021/jacs.3c06433***
 
 This tutorial use this paper cited above (link here: [kanatzidisite](https://doi.org/10.1021/jacs.3c06433)). And the CIF used in the tutorial was pulled from the CDC database having already been deposited there by the authors [link here](https://www.ccdc.cam.ac.uk/structures/search?pid=ccdc:2270579&issn=0002-7863&id=doi:10.1021/jacs.3c06433&sid=ACS). The deposition ID is 2270579. 
