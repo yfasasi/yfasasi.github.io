@@ -39,18 +39,18 @@ We wil go over all of these in a bit to have an idea of how to structure and cre
 
 > **Installing Quantum ESPRESSO v6.8 (WSL + Conda):** In previous tutorials, we installed Quantum ESPRESSO v7.5, which for now has some compatibility issues with PyProcar's XML/projection parser. To make sure everything is good, we will use **Quantum ESPRESSO v6.8** in this notebook. If you are on Windows, open your **WSL (Ubuntu)** terminal and install v6.8 into a dedicated Conda environment using `conda-forge`:
 > ```bash
-> # 1. Create and activate a Conda environment from your terminal
+> # Create and activate a Conda environment from your terminal
 > conda create -n DFT_Projects python=3.10 -y
 > conda activate DFT_Projects
 >
-> # 2. Install Quantum ESPRESSO v6.8 from conda-forge
+> # then install 
 > conda install -c conda-forge qe=6.8 -y
 >
-> # 3. Install PyProcar, Pymatgen, ASE, and Jupyter inside the same environment
+> # then pip the packages
 > pip install pyprocar pymatgen ase mp-api jupyterlab
 > ```
 > Once installed, verify your version by running `pw.x --version` (it should say `Program PWSCF v.6.8`) and launch JupyterLab from that environment.
-> To launch a jupyternotebbok from the same enviroment, just type Jupyer lab, and you can copy one of the given links to a browser, and it will drop you straight into a folder named "DFT_Projects" that you already create with conda
+> To launch a jupyternotebbok from the same enviroment, just type Jupyter lab, and you can copy one of the given links to a browser, and it will drop you straight into a folder named "DFT_Projects" that you already create with conda
 
 
 
