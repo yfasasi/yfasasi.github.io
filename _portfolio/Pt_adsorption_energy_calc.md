@@ -46,7 +46,7 @@ where:
 - My pseudpotentials file is located inside the DFT_Projects folder where the entire calculation was done. The each individual folder was created inside this DFT_Projects folder. There are three more folders in there: Pt_with_adsorbates (where the all the relax input and output files for isolated molecules on Pt wwere saved), Molecule_only folder (where all the relaxed input and output files for the isolated gas molecules were saved) and the Meta_only folder where the relax files for the bulk Pt metal alone was saved.
 - This explain why the files and directories were nested the way they are in this notebook. You can create your own files and directory diferently but the calculation generally stays the same. The pathlib module effectively ensures anyone runnung the calulation dont face any issues concerning forward or backward slashes on either Windoes/Mac/linux.
 
-![VESTA image of NH3 on PT(110) after relaxation](/images/relaxed_nH3_pt.png)
+![VESTA image of NH3 on PT(110) after relaxation](/images/relaxed_Nh3_pt.png)
 
 
 ```python
