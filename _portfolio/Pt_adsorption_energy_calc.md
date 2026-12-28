@@ -42,6 +42,7 @@ where:
 - **<i>E</i><sub>adsorbate</sub>**: Total relaxed energy of the isolated molecule (Part C)
 
 **Important note on vander Waals correction used in the calculation**
+
 Standard exchange correlational functional such as PBE doesnt describe the long range electron correlation. This causes them to miss attractive dispersion forces that bind molecules on metal surfaces. To add this back, we use the any of the grimme's dispersion correction such as grimme-d3. And we maintain this across the 3 calculations (even for the isolated molecule on its own) otherwise the energy we obtain will not be comparable and we wont be able to effectively subtract them. 
 
 
