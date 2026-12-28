@@ -41,6 +41,9 @@ where:
 - **<i>E</i><sub>metal</sub>**: Total relaxed energy of the clean metal slab (Part B)
 - **<i>E</i><sub>adsorbate</sub>**: Total relaxed energy of the isolated molecule (Part C)
 
+**Important note on vander Waals correction used in the calculation**
+Standard exchange correlational functional such as PBE doesnt describe the long range electron correlation. This causes them to miss attractive dispersion forces that bind molecules on metal surfaces. To add this back, we use the any of the grimme's dispersion correction such as grimme-d3. And we maintain this across the 3 calculations (even for the isolated molecule on its own) otherwise the energy we obtain will not be comparable and we wont be able to effectively subtract them. 
+
 
 **Note on File and directory creations**:
 - My pseudpotentials file is located inside the DFT_Projects folder where the entire calculation was done. The each individual folder was created inside this DFT_Projects folder. There are three more folders in there: Pt_with_adsorbates (where the all the relax input and output files for isolated molecules on Pt wwere saved), Molecule_only folder (where all the relaxed input and output files for the isolated gas molecules were saved) and the Meta_only folder where the relax files for the bulk Pt metal alone was saved.
