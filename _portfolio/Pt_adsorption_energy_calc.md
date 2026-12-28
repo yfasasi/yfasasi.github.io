@@ -36,10 +36,10 @@ Then the final relaxed energies were obtained and the adsorption energy is the c
 $$E_{\text{ads}} = E_{\text{adsorbate + metal}} - \left( E_{\text{metal}} + E_{\text{adsorbate}} \right)$$
 
 where:
-- **$E_{\text{ads}}$**: Adsorption energy (negative values means exothermic, favorable binding)
-- **$E_{\text{adsorbate + metal}}$**: Total relaxed energy of the adsorbate bound to the metal slab (Part A)
-- **$E_{\text{metal}}$**: Total relaxed energy of the metal slab alone (Part B)
-- **$E_{\text{adsorbate}}$**: Total relaxed energy of the isolated molecule (Part C)
+- $E_{\text{ads}}$: Adsorption energy (negative values means exothermic, favorable binding)
+- $E_{\text{adsorbate + metal}}$: Total relaxed energy of the adsorbate bound to the metal slab (Part A)
+- $E_{\text{metal}}$: Total relaxed energy of the metal slab alone (Part B)
+- $E_{\text{adsorbate}}$: Total relaxed energy of the isolated molecule (Part C)
 
 
 **Note on File and directory creations**:
