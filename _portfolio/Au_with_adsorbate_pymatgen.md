@@ -64,7 +64,7 @@ adsorbates = {"NH3":a3.get_molecule(molecule("NH3")),
               "H2O":a3.get_molecule(molecule("H2O"))} #molecule("") is an ASE function used to build a molecule. so we convert it to pymatgen molecule
 pseudos = {"Au":"au_pbe_v1.uspp.F.UPF","N":"n_pbe_v1.2.uspp.F.UPF","H":"h_pbe_v1.4.uspp.F.UPF","O":"o_pbe_v1.2.uspp.F.UPF"}
 from copy import deepcopy
-qe_input = {"calculation":"relax","ecutwfc":60,"ecutrho":600,"pseudo_dir":list((Path.cwd()).glob("*all_pbe*"))[0],"occupations":"smearing",
+qe_input = {"calculation":"relax","ecutwfc":60,"ecutrho":600,"pseudo_dir":list((Path.cwd().parent.parent).glob("**/*all_pbe*"))[0],"occupations":"smearing",
                    "smearing":"gaussian","degauss":0.05,"vdw_corr":"dft-d3","etot_conv_thr":1e-6,"forc_conv_thr":1e-7,"conv_thr":1e-8,"tprnfor":True,"tstress":False}
 for site,coordinates in adsorption_sites.items():
     if site == "all":
@@ -121,7 +121,7 @@ with open(Path.cwd()/"Au_with_adsorbates"/"Metal_Only"/"Bulk_Au110_relax.in","r"
 ```python
 #Molecule (adsorbates) Only
 
-(Path.cwd()/"/"Molecule_only").mkdir(exist_ok=True)
+(Path.cwd()/"Au_with_adsorbates"/"Molecule_only").mkdir(exist_ok=True)
 
 adsorbates = {"NH3":molecule("NH3"),
                   "H2O":molecule("H2O")}
@@ -149,29 +149,17 @@ for mole,ads in adsorbates.items():
 # Analysis
 
 
-```python
-adsorbates_with_metal_output_files = {"Au_NH3":[list((Path.cwd()/"Au_with_adsorbates"/"metal_molecule").glob("*NH3*_bridge*.out")),
-                                                list((Path.cwd()/"Au_with_adsorbates"/"metal_molecule").glob("*NH3*_ontop*.out"))],
-                                     "Au_H2O":[list((Path.cwd()/"Au_with_adsorbates"/"metal_molecule").glob("*H2O*_bridge*.out")),
-                                                list((Path.cwd()/"Au_with_adsorbates"/"metal_molecule").glob("*H2O*_ontop*.out"))]}
-
-print(adsorbates_with_metal_output_files["Au_H2O"])
-```
-
-    [[PosixPath('/mnt/c/Users/Test_PC/DFT_Projects/Au_with_adsorbates/metal_molecule/Bulk_Au_with_H2O_bridge_0.out'), PosixPath('/mnt/c/Users/Test_PC/DFT_Projects/Au_with_adsorbates/metal_molecule/Bulk_Au_with_H2O_bridge_1.out')], [PosixPath('/mnt/c/Users/Test_PC/DFT_Projects/Au_with_adsorbates/metal_molecule/Bulk_Au_with_H2O_ontop_0.out')]]
-
-
 
 ```python
 from pathlib import Path
 
 
 base_dir = Path.cwd() / "Au_with_adsorbates"
-adsorbates_with_metal_output_files = {"Au_NH3": sorted((base_dir / "metal_molecule").glob("*NH3*.out")),"Au_H2O": sorted((base_dir / "metal_molecule").glob("*H2O*.out"))}
+adsorbates_with_metal_output_files = {"Au_NH3": sorted((base_dir).glob("*NH3*.out")),"Au_H2O": sorted((base_dir / "metal_molecule").glob("*H2O*.out"))}
 from ase.io import read
 E_metal = read(next((base_dir / "Metal_Only").glob("*.out")), format="espresso-out", index=-1).get_potential_energy()
-E_NH3 = read(base_dir / "molecule_only" / "NH3.out", format="espresso-out", index=-1).get_potential_energy()
-E_H2O = read(base_dir / "molecule_only" / "H2O.out", format="espresso-out", index=-1).get_potential_energy()
+E_NH3 = read(base_dir / "Molecule_only" / "NH3.out", format="espresso-out", index=-1).get_potential_energy()
+E_H2O = read(base_dir / "Molecule_only" / "H2O.out", format="espresso-out", index=-1).get_potential_energy()
 
 dictionary_energies = {"Au_NH3": E_NH3, "Au_H2O": E_H2O}
 
