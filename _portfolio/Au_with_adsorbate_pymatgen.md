@@ -155,7 +155,7 @@ from pathlib import Path
 
 
 base_dir = Path.cwd() / "Au_with_adsorbates"
-adsorbates_with_metal_output_files = {"Au_NH3": sorted((base_dir).glob("*NH3*.out")),"Au_H2O": sorted((base_dir / "metal_molecule").glob("*H2O*.out"))}
+adsorbates_with_metal_output_files = {"Au_NH3": sorted((base_dir).glob("*NH3*.out")),"Au_H2O": sorted((base_dir).glob("*H2O*.out"))}
 from ase.io import read
 E_metal = read(next((base_dir / "Metal_Only").glob("*.out")), format="espresso-out", index=-1).get_potential_energy()
 E_NH3 = read(base_dir / "Molecule_only" / "NH3.out", format="espresso-out", index=-1).get_potential_energy()
