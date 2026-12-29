@@ -1,7 +1,7 @@
 ---
 title: Adsorption Energy Calculation for Platinum(110) surface using the Atomic Simulation Environment(ASE) Package Part 1
 excerpt: Adsorption Energy calculation using ASE inside Jupyter Notebook
-date: 2026-12-25
+date: 2026-12-25 08:00:00
 tags:
 - ASE
 - Adsorption Energy
