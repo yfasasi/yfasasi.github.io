@@ -1,7 +1,7 @@
 ---
 title: Adsorption Energy Calculation for Bulk Gold (Au) Using the Python Material Genomics (Pymatgen)
 excerpt: How to do adsorption energy calculation for bulk Metals with Pymatgen
-date: 2026-25-12
+date: 2026-25-2026
 tags:
 - Pymatgen
 - Quantum Espresso
