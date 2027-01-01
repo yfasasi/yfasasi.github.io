@@ -1,6 +1,7 @@
 ---
-title:"Standard DFT exchange correlational Functionals sometimes fail to accurately describe strongly correlated systems; A case for Hubbard U"
-exceprt:"Effect of self interaction error in d electrons on electronic band structure"
+title: "Standard DFT exchange-correlation functionals sometimes fail to accurately describe strongly correlated systems: A case for Hubbard U"
+excerpt: "Effect of self-interaction error in d electrons on electronic band structure"
+collection: portfolio
 date: 2026-12-31
 ---
 
